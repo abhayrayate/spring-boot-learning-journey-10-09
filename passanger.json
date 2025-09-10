@@ -1,0 +1,11 @@
+{
+	"name": "Rama",
+	"from": "Maharashtra",
+	"to": "Hyderabad",
+	"gender": "Male",
+	"add": {
+		"city": "Pune",
+		"state": "Maharashtra",
+		"country": "India"
+	}
+}
